@@ -47,6 +47,7 @@ interests:
   - Drifting models.
   - Image inverse problems.
   - Proximal algorithms.
+  - Large Language Models.
 
 education:
   - area: PhD in Machine Learning & Image Processing
