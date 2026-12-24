@@ -7,8 +7,8 @@ authors:
 date: "2026-01-01"
 publishDate: "2026-01-01"
 publication_types: ['3']
-publication: "arXiv preprint arXiv:2605.08392, 2026"
-publication_short: ''
+publication: "Under review at *AISTATS 2027* (arXiv:2605.08392)"
+publication_short: "Under review at *AISTATS 2027*"
 abstract: ''
 featured: false
 url_pdf: "https://arxiv.org/pdf/2605.08392"
