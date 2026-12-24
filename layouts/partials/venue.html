@@ -1,0 +1,4 @@
+{{- /* Venue, followed by the year when the venue does not mention one. */ -}}
+{{- $text := .text | default "" -}}
+{{- with $text }}{{ . | markdownify }}{{ end -}}
+{{- if not (findRE `(19|20)[0-9][0-9]` $text) }}{{ if $text }}, {{ end }}{{ .year }}{{ end -}}

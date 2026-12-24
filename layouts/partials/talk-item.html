@@ -1,12 +1,9 @@
 <article class="talk-item">
-  <div class="item-date">
-    <span class="date-day">{{ .Date.Format "02" }}</span>
-    <span>{{ .Date.Format "Jan 2006" }}</span>
-  </div>
-  <div class="item-body">
-    <p class="eyebrow">{{ .Params.location | default "Talk" }}</p>
+  <time class="item-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2006" }}</time>
+  <div>
     <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
-    {{ with .Params.summary }}<p class="summary">{{ . | markdownify }}</p>{{ end }}
+    {{ with .Params.summary }}<p>{{ . | markdownify }}</p>{{ end }}
+    {{ with .Params.location }}<p class="venue">{{ . }}</p>{{ end }}
     {{ partial "resource-links.html" . }}
   </div>
 </article>
