@@ -46,7 +46,7 @@ interests:
   - Diffusion models & Flow Matching.
   - Drifting models.
   - Image inverse problems.
-  - Proximal algorithms.
+  - Non-convex optimization.
   - Large Language Models.
 
 education:
