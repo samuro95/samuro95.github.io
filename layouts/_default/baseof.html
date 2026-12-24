@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f7f5f0">
+    <meta name="theme-color" content="#ffffff">
     <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
     {{ $description := site.Params.marketing.seo.description | default "Personal research website of Samuel Hurault." }}
     {{ with .Params.summary }}{{ $description = . | plainify }}{{ end }}
